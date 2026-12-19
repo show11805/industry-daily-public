@@ -1,0 +1,4 @@
+__pycache__/
+data/news_store*
+data/*.tmp
+site/

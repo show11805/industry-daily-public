@@ -1,0 +1,306 @@
+{
+  "retention_days": 8,
+  "categories": [
+    {
+      "id": "pcb",
+      "label": "PCB / ABF / CCL",
+      "color": "cyan",
+      "pattern": "PCB|CCL|ABF|BGA|FC-BGA|載板|载板|基板|기판|覆銅|覆铜|銅箔基板|電路板|电路板|欣興|3037|景碩|南電|台光電|台燿|聯茂|金像電|臻鼎|玻纖布|玻璃布|玻璃基板|ガラスクロス|イビデン|日東紡|レゾナック|味の素|深南电路|沪电|生益科技|胜宏|삼성전기|LG이노텍|Unimicron|Ibiden|Nittobo"
+    },
+    {
+      "id": "semi",
+      "label": "先進封裝 / 晶片",
+      "color": "purple",
+      "pattern": "台積電|台积电|TSMC|CoWoS|CoPoS|SoIC|EMIB|Foveros|先進封裝|先进封装|advanced packaging|半導體|半導体|半导体|반도체|晶圓|晶圆|HBM|DRAM|NAND|DDR|LPDDR|RDIMM|長鑫|长鑫|CXMT|EUV|ASML|SK hynix|SK하이닉스|하이닉스|美光|Micron|NVIDIA|NVDA|輝達|英偉達|英伟达|AMD|Intel|英特爾|英特尔|聯發科|联发科|2454|穩懋|3105|日月光|封裝|封装|패키지|パッケージ|foundry|wafer|chip|chipmaker|semiconductor|2nm|3nm|2奈米|3奈米"
+    },
+    {
+      "id": "optics",
+      "label": "CPO / 矽光子 / InP",
+      "color": "emerald",
+      "pattern": "CPO|NPO|矽光子|硅光子|硅光|光通訊|光通信|光模組|光模块|光收發|光收发|光互連|光互连|光電融合|광통신|InP|磷化銦|磷化铟|optical|optics|photonics|co-packaged optics|transceiver|800G|1.6T|LightCounting|Cignal AI"
+    },
+    {
+      "id": "server",
+      "label": "AI 伺服器 / 液冷",
+      "color": "amber",
+      "pattern": "AI\\s*伺服器|AI\\s*server|伺服器|服务器|液冷|水冷|水冷板|散熱|散热|浸沒式|液浸|냉각|액침냉각|liquid cooling|cooling|thermal|奇鋐|3017|雙鴻|3324|GB200|GB300|VR200|NVL72|Rubin|Blackwell|機櫃|机柜|server rack|rack|資料中心|數據中心|数据中心|data center|data centre|データセンター|데이터센터"
+    },
+    {
+      "id": "csp",
+      "label": "CSP / AI 模型 / CapEx",
+      "color": "sky",
+      "pattern": "CSP|Microsoft|MSFT|微軟|微软|Amazon|AWS|AMZN|亞馬遜|亚马逊|Alphabet|Google|GOOGL|谷歌|Meta|Oracle|甲骨文|CoreWeave|SpaceX|Starlink|星鏈|星链|低軌衛星|低轨卫星|低軌道衛星|衛星|卫星|위성|satellite|OpenAI|Anthropic|Claude|xAI|Gemini|資本支出|资本支出|capex|capital expenditure|算力|大模型|大型語言模型|語言模型|大语言模型|AI模型|AI 模型|基礎模型|LLM|MW|GW|hyperscal*|foundation model|Azure"
+    },
+    {
+      "id": "materials",
+      "label": "原物料 / 航運",
+      "color": "rose",
+      "pattern": "原物料|化學|化学|特化|特用化學|樹脂|树脂|銅箔|铜箔|T-glass|低介電|光阻|稀土|銅價|铜价|原油|油價|油价|塑化|石化|航運|航运|海運|海运|貨櫃|货柜|貨櫃輪|散裝|散装|散裝船|乾散貨|干散货|運價|运价|運費|运费|長榮海|長榮航|陽明海|萬海|裕民航|慧洋|BDI|SCFI|WCI|CCFI|shipping|container shipping|container rates|dry bulk|freight|tanker|chemical|commodity|commodities"
+    },
+    {
+      "id": "tw_rating",
+      "label": "台股 / 目標價",
+      "color": "orange",
+      "pattern": "目標價|目标价|外資|投顧|評等|评等|升評|降評|調升|調降|上修|下修|法說|營收|月營收|財報|毛利率|EPS|買進|賣出|優於大盤|權證|處置|注意股|重大訊息|重訊|漲停|跌停|除息|除權|股利|庫藏股|現金增資"
+    },
+    {
+      "id": "robotics",
+      "label": "機器人 / 具身AI",
+      "color": "emerald",
+      "pattern": "機器人|机器人|ロボット|로봇|robot|robotics|humanoid|人形機器人|具身智能|embodied AI|Optimus|Figure AI|Unitree|宇樹|宇树|波士頓動力|Boston Dynamics|Agility Robotics|協作型|減速機|减速机|諧波|谐波|絲桿|丝杠|滾柱|靈巧手|灵巧手|伺服馬達|致動器|actuator|上銀|2049|所羅門|2359|大銀微|亞光|3019|直得|台灣精銳|Fanuc|ファナック|Yaskawa|安川|Harmonic Drive|ハーモニック|두산로보틱스|레인보우로보틱스|汇川|鸣志|三花智控|拓普集团|绿的谐波"
+    }
+  ],
+  "feeds": [
+    {
+      "id": "tw-pcb",
+      "name": "台灣 Google News・PCB/載板/欣興",
+      "region": "TW",
+      "kind": "redirect",
+      "enabled": true,
+      "url": "https://news.google.com/rss/search?q=(欣興+OR+3037+OR+ABF載板+OR+PCB+OR+CCL+OR+玻纖布+OR+台光電)+when:7d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
+    },
+    {
+      "id": "tw-semi",
+      "name": "台灣 Google News・先進封裝/半導體",
+      "region": "TW",
+      "kind": "redirect",
+      "enabled": true,
+      "url": "https://news.google.com/rss/search?q=(台積電+OR+CoWoS+OR+CoPoS+OR+SoIC+OR+EMIB+OR+玻璃基板+OR+先進封裝)+when:7d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
+    },
+    {
+      "id": "tw-optics",
+      "name": "台灣 Google News・CPO/矽光子/InP",
+      "region": "TW",
+      "kind": "redirect",
+      "enabled": true,
+      "url": "https://news.google.com/rss/search?q=(CPO+OR+矽光子+OR+磷化銦+OR+InP+OR+光通訊+OR+聯亞+OR+穩懋)+when:7d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
+    },
+    {
+      "id": "tw-server",
+      "name": "台灣 Google News・AI伺服器/液冷",
+      "region": "TW",
+      "kind": "redirect",
+      "enabled": true,
+      "url": "https://news.google.com/rss/search?q=(AI伺服器+OR+液冷+OR+水冷板+OR+奇鋐+OR+雙鴻+OR+資料中心+OR+GB300)+when:7d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
+    },
+    {
+      "id": "tw-rating",
+      "name": "台灣 Google News・法人目標價/評等",
+      "region": "TW",
+      "kind": "redirect",
+      "enabled": true,
+      "url": "https://news.google.com/rss/search?q=(目標價+(欣興+OR+台積電+OR+奇鋐+OR+聯發科+OR+穩懋+OR+台光電+OR+AI伺服器))+when:7d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
+    },
+    {
+      "id": "tw-materials",
+      "name": "台灣 Google News・原物料/航運",
+      "region": "TW",
+      "kind": "redirect",
+      "enabled": true,
+      "url": "https://news.google.com/rss/search?q=(貨櫃航運+OR+散裝航運+OR+SCFI+OR+BDI+OR+半導體材料+OR+特化+OR+銅箔基板)+when:7d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
+    },
+    {
+      "id": "global-csp",
+      "name": "Global Google News・CSP/AI資本支出",
+      "region": "Global",
+      "kind": "redirect",
+      "enabled": true,
+      "url": "https://news.google.com/rss/search?q=((Microsoft+OR+Amazon+OR+Alphabet+OR+Meta+OR+SpaceX+OR+OpenAI+OR+Anthropic)+(capex+OR+%22data+center%22+OR+%22AI+infrastructure%22+OR+chip+OR+financing))+when:7d&hl=en-US&gl=US&ceid=US:en"
+    },
+    {
+      "id": "global-tech",
+      "name": "Global Google News・封裝/光通訊/液冷",
+      "region": "Global",
+      "kind": "redirect",
+      "enabled": true,
+      "url": "https://news.google.com/rss/search?q=(%22AI+server%22+OR+%22co-packaged+optics%22+OR+%22advanced+packaging%22+OR+%22data+center+cooling%22+OR+%22glass+substrate%22+OR+CoWoS)+when:7d&hl=en-US&gl=US&ceid=US:en"
+    },
+    {
+      "id": "global-research",
+      "name": "Global Google News・研調機構精選",
+      "region": "Global",
+      "kind": "redirect",
+      "enabled": true,
+      "url": "https://news.google.com/rss/search?q=(site:trendforce.com+OR+site:semianalysis.com+OR+site:omdia.tech.informa.com+OR+site:techinsights.com+OR+site:yolegroup.com+OR+site:lightcounting.com+OR+site:cignal.ai)+when:8d&hl=en-US&gl=US&ceid=US:en"
+    },
+    {
+      "id": "pub-trendforce",
+      "name": "TrendForce",
+      "region": "Global",
+      "kind": "publisher",
+      "enabled": true,
+      "url": "https://www.trendforce.com/news/feed/"
+    },
+    {
+      "id": "pub-udn-industry",
+      "name": "經濟日報・產業",
+      "region": "TW",
+      "kind": "publisher",
+      "enabled": true,
+      "url": "https://money.udn.com/rssfeed/news/1001/5591?ch=money",
+      "filter_relevant": true
+    },
+    {
+      "id": "pub-semiengineering",
+      "name": "Semiconductor Engineering",
+      "region": "Global",
+      "kind": "publisher",
+      "enabled": true,
+      "url": "https://semiengineering.com/feed/"
+    },
+    {
+      "id": "pub-dcd",
+      "name": "DCD 資料中心動態",
+      "region": "Global",
+      "kind": "publisher",
+      "enabled": true,
+      "url": "https://www.datacenterdynamics.com/en/rss/",
+      "filter_relevant": true
+    },
+    {
+      "id": "pub-nvidia",
+      "name": "NVIDIA Blog",
+      "region": "Global",
+      "kind": "publisher",
+      "enabled": true,
+      "url": "https://blogs.nvidia.com/feed/"
+    },
+    {
+      "id": "pub-cignal",
+      "name": "Cignal AI",
+      "region": "Global",
+      "kind": "publisher",
+      "enabled": true,
+      "url": "https://cignal.ai/feed/"
+    },
+    {
+      "id": "pub-tomshardware",
+      "name": "Tom's Hardware",
+      "region": "Global",
+      "kind": "publisher",
+      "enabled": true,
+      "url": "https://www.tomshardware.com/feeds/all",
+      "filter_relevant": true
+    },
+    {
+      "id": "pub-aws",
+      "name": "AWS News Blog",
+      "region": "Global",
+      "kind": "publisher",
+      "enabled": true,
+      "url": "https://aws.amazon.com/blogs/aws/feed/",
+      "filter_relevant": true
+    },
+    {
+      "id": "pub-azure",
+      "name": "Microsoft Azure Blog",
+      "region": "Global",
+      "kind": "publisher",
+      "enabled": true,
+      "url": "https://azure.microsoft.com/en-us/blog/feed/",
+      "filter_relevant": true
+    },
+    {
+      "id": "jp-pcb",
+      "name": "日本 Google News・Ibiden/日東紡/ABF",
+      "region": "JP",
+      "kind": "redirect",
+      "enabled": true,
+      "url": "https://news.google.com/rss/search?q=(イビデン+OR+日東紡+OR+味の素ビルドアップフィルム+OR+レゾナック+OR+半導体パッケージ+OR+光電融合+OR+液冷)+when:8d&hl=ja&gl=JP&ceid=JP:ja"
+    },
+    {
+      "id": "pub-eetimes-jp",
+      "name": "ITmedia EE Times Japan",
+      "region": "JP",
+      "kind": "publisher",
+      "enabled": true,
+      "url": "https://rss.itmedia.co.jp/rss/2.0/eetimes.xml",
+      "filter_relevant": true
+    },
+    {
+      "id": "kr-semi",
+      "name": "韓國 Google News・HBM/基板/液冷",
+      "region": "KR",
+      "kind": "redirect",
+      "enabled": true,
+      "url": "https://news.google.com/rss/search?q=(삼성전기+OR+LG이노텍+OR+SK하이닉스+OR+FC-BGA+OR+HBM+OR+유리기판+OR+액침냉각+OR+광통신)+when:8d&hl=ko&gl=KR&ceid=KR:ko"
+    },
+    {
+      "id": "pub-skhynix",
+      "name": "SK hynix Newsroom",
+      "region": "KR",
+      "kind": "publisher",
+      "enabled": true,
+      "url": "https://news.skhynix.com/feed/"
+    },
+    {
+      "id": "pub-thelec",
+      "name": "The Elec",
+      "region": "KR",
+      "kind": "publisher",
+      "enabled": true,
+      "url": "https://www.thelec.kr/rss/allArticle.xml",
+      "filter_relevant": true
+    },
+    {
+      "id": "pub-samsung-kr",
+      "name": "Samsung Newsroom Korea",
+      "region": "KR",
+      "kind": "publisher",
+      "enabled": true,
+      "url": "https://news.samsung.com/kr/feed",
+      "filter_relevant": true
+    },
+    {
+      "id": "cn-pcb",
+      "name": "中國 Google News・深南/滬電/光模組",
+      "region": "CN",
+      "kind": "redirect",
+      "enabled": true,
+      "url": "https://news.google.com/rss/search?q=(深南电路+OR+沪电股份+OR+生益科技+OR+胜宏科技+OR+高速覆铜板+OR+光模块+OR+服务器液冷+OR+低轨卫星)+when:8d&hl=zh-CN&gl=CN&ceid=CN:zh-Hans"
+    },
+    {
+      "id": "pub-ithome",
+      "name": "IT之家",
+      "region": "CN",
+      "kind": "publisher",
+      "enabled": true,
+      "url": "https://www.ithome.com/rss/",
+      "filter_relevant": true
+    },
+    {
+      "id": "tw-robotics",
+      "name": "台灣 Google News・機器人/具身AI",
+      "region": "TW",
+      "kind": "redirect",
+      "enabled": true,
+      "url": "https://news.google.com/rss/search?q=(機器人+OR+人形機器人+OR+具身智能+OR+上銀+OR+所羅門+OR+亞光+OR+諧波減速機)+when:7d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
+    },
+    {
+      "id": "global-robotics",
+      "name": "Global Google News・Humanoid & Robotics",
+      "region": "Global",
+      "kind": "redirect",
+      "enabled": true,
+      "url": "https://news.google.com/rss/search?q=(%22humanoid+robot%22+OR+%22embodied+AI%22+OR+%22Figure+AI%22+OR+Unitree+OR+%22Tesla+Optimus%22+OR+%22Boston+Dynamics%22+OR+%22industrial+robot%22)+when:7d&hl=en-US&gl=US&ceid=US:en"
+    },
+    {
+      "id": "jp-robotics",
+      "name": "日本 Google News・ロボット/FA/減速機",
+      "region": "JP",
+      "kind": "redirect",
+      "enabled": true,
+      "url": "https://news.google.com/rss/search?q=(ヒューマノイド+OR+産業用ロボット+OR+ファナック+OR+安川電機+OR+ハーモニックドライブ)+when:8d&hl=ja&gl=JP&ceid=JP:ja"
+    },
+    {
+      "id": "cn-robotics",
+      "name": "中國 Google News・人形機器人/具身智能",
+      "region": "CN",
+      "kind": "redirect",
+      "enabled": true,
+      "url": "https://news.google.com/rss/search?q=(人形机器人+OR+具身智能+OR+宇树科技+OR+绿的谐波+OR+三花智控+OR+拓普集团)+when:8d&hl=zh-CN&gl=CN&ceid=CN:zh-Hans"
+    }
+  ],
+  "holdings": [],
+  "watchlist": []
+}

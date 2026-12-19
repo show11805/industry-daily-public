@@ -1,0 +1,50 @@
+name: 每日產業日報
+on:
+  schedule:
+    # 台北時間 07:17～23:17 每小時一次（UTC 23、0～15 點）
+    - cron: '17 23,0-15 * * *'
+    # 台北時間深夜 00:17、03:17、06:17（UTC 16、19、22 點）
+    - cron: '17 16,19,22 * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+concurrency:
+  group: industry-daily
+  cancel-in-progress: false
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: 抓取新聞、補翻繁中、產生網頁
+        run: python -B cloud_run.py
+      - name: 保存翻譯結果（下次沿用，不重翻）
+        run: |
+          git add data/translation_cache.json
+          if git diff --cached --quiet; then echo "翻譯結果沒有變動"; exit 0; fi
+          git -c user.name="industry-daily-bot" -c user.email= commit -m "chore: 更新翻譯快取 [skip ci]"
+          for i in 1 2 3; do
+            git -c user.name="industry-daily-bot" -c user.email= pull --rebase origin main && git push origin HEAD:main && exit 0
+            sleep 15
+          done
+          exit 1
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - id: deploy
+        uses: actions/deploy-pages@v4
