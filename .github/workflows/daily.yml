@@ -63,6 +63,8 @@ jobs:
     timeout-minutes: 30
     steps:
       - uses: actions/checkout@v4
+      - name: Verify Python HTTP identity
+        run: python3 -I scripts/identified_http.py
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
